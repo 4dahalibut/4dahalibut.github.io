@@ -241,3 +241,8 @@ th, td { padding: 0.3em 0.8em; border-bottom: 1px solid var(--separator); text-a
 .gb-meta { margin: 0; font-size: 0.8rem; color: var(--secondary); }
 .gb-empty { color: var(--secondary); font-style: italic; }
 .gb-tag { font-size: 0.7rem; letter-spacing: 0.06em; text-transform: uppercase; border: 1px solid var(--separator); border-radius: 3px; padding: 0 0.35em; margin-right: 0.3em; }
+
+// Projects page: one block per project, details in a quiet line beneath.
+.projects h2 { font-size: 1.2rem; margin: 2.2em 0 0.4em; border-bottom: none; padding-bottom: 0; }
+.projects h2:first-child { margin-top: 0.5em; }
+.project-meta { font-size: 0.8rem; color: var(--secondary); text-align: left; hyphens: manual; -webkit-hyphens: manual; }

@@ -92,7 +92,7 @@ async function page(env, url) {
 </head>
 <body>
   <nav class="top">
-    <a href="/">Home</a> · <a href="/about/">About</a> · <a href="/guestbook">Guestbook</a> · <a href="https://4dahalibut.substack.com">Substack</a> · <a href="/feed.xml">RSS</a>
+    <a href="/">Home</a> · <a href="/about/">About</a> · <a href="/projects/">Projects</a> · <a href="/guestbook">Guestbook</a> · <a href="https://4dahalibut.substack.com">Substack</a> · <a href="/feed.xml">RSS</a>
   </nav>
   <main>
     <article>
