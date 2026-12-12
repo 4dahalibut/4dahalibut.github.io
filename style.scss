@@ -63,7 +63,7 @@ a {
 a:visited { color: var(--link-visited); border-bottom-color: var(--link-visited-underline); }
 a:hover { border-bottom-style: solid; }
 
-nav.top, footer {
+nav.top {
   text-align: center;
   font-size: 0.75rem;
   letter-spacing: 0.08em;
@@ -71,9 +71,10 @@ nav.top, footer {
   color: var(--secondary);
 }
 nav.top { padding: 1.2rem 0 0; }
-footer { margin: 4rem 0 2rem; padding-top: 1rem; border-top: 1px solid var(--separator); }
-nav.top a, footer a, nav.top a:visited, footer a:visited { color: var(--secondary); border-bottom: none; }
-nav.top a:hover, footer a:hover { color: var(--text); }
+nav.top a, nav.top a:visited { color: var(--secondary); border-bottom: none; }
+nav.top a:hover { color: var(--text); }
+
+main { padding-bottom: 4rem; }
 
 h1, h2, h3, h4 { line-height: 1.25; font-weight: 700; }
 
