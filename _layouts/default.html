@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if page.title %}{{ page.title | strip_html }} · {% endif %}j0sh.us</title>
+  <title>{% if page.title %}{{ page.title | strip_html }} · {% elsif page.tag %}{% include tag-label.html tag=page.tag %} · {% endif %}j0sh.us</title>
   {%- assign description = page.excerpt | strip_html | strip_newlines | strip %}
   {%- if description == "" and page.date %}{% assign description = page.content | strip_html | strip_newlines | strip | truncatewords: 45 %}{% endif %}
   {%- if description == "" %}{% assign description = site.description %}{% endif %}

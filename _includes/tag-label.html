@@ -1,0 +1,1 @@
+{%- assign tag_label = site.data.tag_labels[include.tag] -%}{%- unless tag_label -%}{%- assign tag_label = include.tag | replace: "-", " " | capitalize -%}{%- endunless -%}{{- tag_label -}}

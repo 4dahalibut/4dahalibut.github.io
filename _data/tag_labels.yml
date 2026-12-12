@@ -1,0 +1,4 @@
+# How tag slugs are shown. Tags not listed here get a capital first letter
+# and spaces for hyphens (e.g. "personal" -> "Personal").
+ai: AI
+industrial-policy: Industrial policy
