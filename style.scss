@@ -177,3 +177,9 @@ th, td { padding: 0.3em 0.8em; border-bottom: 1px solid var(--separator); text-a
 .topics a, .tags a { border-bottom: none; }
 .tags { font-size: 0.75rem; letter-spacing: 0.06em; text-transform: uppercase; white-space: nowrap; }
 .desc .tags { margin-left: 0.4em; }
+
+// Icon links on the About page.
+.social { display: flex; gap: 1.1rem; margin-top: 1.5em; }
+.social a, .social a:visited { color: var(--secondary); border-bottom: none; }
+.social a:hover { color: var(--text); }
+.social svg { width: 1.15rem; height: 1.15rem; display: block; }

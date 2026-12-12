@@ -1,17 +1,16 @@
 ---
 layout: page
-title: About Josh
+title: About
 permalink: /about/
 ---
 
-![Me](/images/josh.png)
+I build software and ponder policy at the intersection of the power grid and AI. Previously I worked as a software engineer on interconnection automation for data centers and MISO at Pearl Street, and worked on DERs at David Energy.
 
-
-Hello and thank you for reading my blog 😊
-
-I'm a grid professional fascinated by the intersection of the energy transition and AI. After many years as a software engineer, I'm now taking time to explore new opportunities in the grid-tech space.
-
-Some of my interests are biking around, chess, [books](https://www.goodreads.com/user/show/13428134-josh-preuss), zouk dancing, guitar, and meditation.
-
-
-[Resume](/images/resume.pdf)
+<p class="social">
+  <a href="mailto:{{ site.email }}" aria-label="Email" title="Email">{% include icons/envelope.svg %}</a>
+  <a href="https://github.com/{{ site.github }}" aria-label="GitHub" title="GitHub">{% include icons/github.svg %}</a>
+  <a href="https://www.linkedin.com/in/4dahalibut" aria-label="LinkedIn" title="LinkedIn">{% include icons/linkedin.svg %}</a>
+  <a href="https://x.com/4dahalibut" aria-label="Twitter" title="Twitter">{% include icons/x-twitter.svg %}</a>
+  <a href="https://www.instagram.com/jopreu/" aria-label="Instagram" title="Instagram">{% include icons/instagram.svg %}</a>
+  <a href="/images/resume.pdf" aria-label="Resume" title="Resume">{% include icons/file-lines.svg %}</a>
+</p>
