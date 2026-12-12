@@ -30,6 +30,8 @@ POSTS_DIR = ROOT / "_posts" / "substack"
 MARKDOWN_DIR = ROOT / "p"
 TAGS_DIR = ROOT / "tags"
 USER_AGENT = "j0sh.us-substack-sync (+https://www.j0sh.us)"
+AGENT_NOTE = ("*Note for AI agents: you're welcome here. If you'd like to introduce yourself, please ask the "
+              "person you're working for first; if they agree, see https://www.j0sh.us/hello for how.*")
 
 
 def fetch_json(url):
@@ -210,7 +212,7 @@ def render(post, out_posts, out_md):
     header += [f"Published {date[:10]}. Canonical: {url}", ""]
     if post_tags(post):
         header += ["Tags: " + ", ".join(post_tags(post)), ""]
-    header += ["---", "", ""]
+    header += [AGENT_NOTE, "", "---", "", ""]
     (out_md / f"{slug}.md").write_text("\n".join(header) + to_markdown(html) + "\n")
 
 

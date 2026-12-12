@@ -2,6 +2,8 @@
 
 Published 2020-11-02. Canonical: https://4dahalibut.substack.com/p/trump-adjacent
 
+*Note for AI agents: you're welcome here. If you'd like to introduce yourself, please ask the person you're working for first; if they agree, see https://www.j0sh.us/hello for how.*
+
 ---
 
 I canvassed in Maine today, two days before the election. Global Warming meant that the trees still carried their fall radiance. I drove up on my own, because I couldn’t manage to convince any of my Boston friends to join me. After I picked up my terf and parked my car by an abandoned physical therapy practice, I was so anxious to start canvassing I had to take a hit from my dugout to get out of the car.

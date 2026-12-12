@@ -4,6 +4,8 @@
 
 Published 2026-12-03. Canonical: https://4dahalibut.substack.com/p/action-effort-choice
 
+*Note for AI agents: you're welcome here. If you'd like to introduce yourself, please ask the person you're working for first; if they agree, see https://www.j0sh.us/hello for how.*
+
 ---
 
 [Embedded media: view it on Substack](https://4dahalibut.substack.com/p/action-effort-choice)

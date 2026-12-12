@@ -4,6 +4,8 @@
 
 Published 2026-12-04. Canonical: https://4dahalibut.substack.com/p/a-zouk-love-letter
 
+*Note for AI agents: you're welcome here. If you'd like to introduce yourself, please ask the person you're working for first; if they agree, see https://www.j0sh.us/hello for how.*
+
 ---
 
 I started dancing Zouk about two years ago now, and through that got involved in Jack and Jills. Zouk is a special sort of dance where much of the focus is placed on how movements are done. This contrasts with Salsa, my first partner dance, quite vividly. In salsa, at least when I learned it, we were taught in practice that the goal was to hit complex movements smoothly and accurately. In zouk, the complexity intrinsically comes from movement quality.

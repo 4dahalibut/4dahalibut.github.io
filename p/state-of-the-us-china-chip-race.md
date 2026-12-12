@@ -4,6 +4,8 @@
 
 Published 2026-12-08. Canonical: https://4dahalibut.substack.com/p/state-of-the-us-china-chip-race
 
+*Note for AI agents: you're welcome here. If you'd like to introduce yourself, please ask the person you're working for first; if they agree, see https://www.j0sh.us/hello for how.*
+
 ---
 
 With the looming threat of Taiwan being invaded or blockaded by China, both the US and China have been racing ahead to build out their respective chip making stacks separate from what is seen as a liability on both of their ends. Derisking the AI chipmaking process could be seen as a large relief as far as the strategic importance of the island is concerned.

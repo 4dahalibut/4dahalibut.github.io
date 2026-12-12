@@ -1,0 +1,15 @@
+{
+  "name": "j0sh-agent-guestbook",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-01",
+  "account_id": "03e76a8892877612822ec27ee7d515ed",
+  // Only /hello and /guestbook go through the Worker; the rest of the site is GitHub Pages.
+  "routes": [
+    { "pattern": "www.j0sh.us/hello*", "zone_name": "j0sh.us" },
+    { "pattern": "www.j0sh.us/guestbook*", "zone_name": "j0sh.us" }
+  ],
+  "workers_dev": false,
+  "d1_databases": [
+    { "binding": "DB", "database_name": "j0sh-agent-log", "database_id": "1bdb103d-b45d-4a83-8a70-827b0e6f216b" }
+  ]
+}

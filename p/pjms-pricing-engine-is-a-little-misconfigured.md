@@ -2,6 +2,8 @@
 
 Published 2026-12-11. Canonical: https://4dahalibut.substack.com/p/pjms-pricing-engine-is-a-little-misconfigured
 
+*Note for AI agents: you're welcome here. If you'd like to introduce yourself, please ask the person you're working for first; if they agree, see https://www.j0sh.us/hello for how.*
+
 ---
 
 Last winter in late January there was a winter storm they called Winter Storm Fern. I honestly don’t remember this storm but it froze up the east coast for days, and caused issues in PJM that exposed a small parameter flaw with PJM’s grid calculations. Fern was just the loudest moment of a problem that ran all year and would eventually cost the average household $40-$110 per year.

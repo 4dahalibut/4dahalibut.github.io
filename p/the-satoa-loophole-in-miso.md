@@ -4,6 +4,8 @@
 
 Published 2026-12-02. Canonical: https://4dahalibut.substack.com/p/the-satoa-loophole-in-miso
 
+*Note for AI agents: you're welcome here. If you'd like to introduce yourself, please ask the person you're working for first; if they agree, see https://www.j0sh.us/hello for how.*
+
 ---
 
 ![](https://substackcdn.com/image/fetch/$s_!zjvS!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2de11dc2-1777-4045-95ad-6fb8c0868102_1400x729.webp)

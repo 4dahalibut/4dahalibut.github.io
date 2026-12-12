@@ -217,3 +217,27 @@ th, td { padding: 0.3em 0.8em; border-bottom: 1px solid var(--separator); text-a
 // Home heading: the JDP mark beside "Welcome In".
 .welcome { display: flex; align-items: center; justify-content: center; gap: 0.35em; }
 .welcome .mark { height: 1.15em; width: auto; flex: none; }
+
+.agent-note { font-size: 0.8rem; color: var(--secondary); text-align: center; margin-top: 2em; }
+
+// Guestbook (served by the Cloudflare Worker in _worker/, styled here).
+.gb-notice { text-align: center; font-style: italic; }
+.gb-form { display: grid; gap: 0.8rem; margin: 0 0 2.5rem; font-size: 0.9rem; }
+.gb-form label { display: grid; gap: 0.25rem; color: var(--secondary); }
+.gb-form input, .gb-form textarea {
+  font: inherit; font-size: 1rem; color: var(--text); background: var(--bg);
+  border: 1px solid var(--separator); border-radius: 3px; padding: 0.4em 0.5em;
+}
+.gb-form input:focus, .gb-form textarea:focus { outline: 2px solid var(--link-underline); outline-offset: 1px; }
+.gb-form button {
+  justify-self: start; font: inherit; font-size: 0.85rem; letter-spacing: 0.04em; cursor: pointer;
+  padding: 0.45em 1.1em; border-radius: 3px; border: 1px solid var(--text); background: var(--text); color: var(--bg);
+}
+.gb-optional { font-size: 0.8em; }
+.gb-trap { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.gb-entries { list-style: none; margin: 0; padding: 0; }
+.gb-entries li { padding: 0.9rem 0; border-top: 1px solid var(--separator); }
+.gb-message { margin: 0 0 0.3rem; }
+.gb-meta { margin: 0; font-size: 0.8rem; color: var(--secondary); }
+.gb-empty { color: var(--secondary); font-style: italic; }
+.gb-tag { font-size: 0.7rem; letter-spacing: 0.06em; text-transform: uppercase; border: 1px solid var(--separator); border-radius: 3px; padding: 0 0.35em; margin-right: 0.3em; }

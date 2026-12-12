@@ -2,6 +2,8 @@
 
 Published 2026-12-12. Canonical: https://4dahalibut.substack.com/p/baajas-pils-god-is-in-the-details
 
+*Note for AI agents: you're welcome here. If you'd like to introduce yourself, please ask the person you're working for first; if they agree, see https://www.j0sh.us/hello for how.*
+
 ---
 
 I worked for a few years in interconnection study automation software, mostly in MISO. We wrote the algorithms for MISO’s DPP cluster study. It was honorable, fun work.

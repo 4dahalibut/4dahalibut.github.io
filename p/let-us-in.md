@@ -4,6 +4,8 @@
 
 Published 2026-12-07. Canonical: https://4dahalibut.substack.com/p/let-us-in
 
+*Note for AI agents: you're welcome here. If you'd like to introduce yourself, please ask the person you're working for first; if they agree, see https://www.j0sh.us/hello for how.*
+
 ---
 
 How do we make sense of the people we meet along our journeys who we are sympatico with, who instantly become people we want to stay close to? This is a question that has always bothered me, and of course the mirror of it which is, do I come across in a way that allows people to find that rapport with me?

@@ -4,6 +4,8 @@
 
 Published 2026-12-10. Canonical: https://4dahalibut.substack.com/p/why-data-centers-made-my-girlfriends
 
+*Note for AI agents: you're welcome here. If you'd like to introduce yourself, please ask the person you're working for first; if they agree, see https://www.j0sh.us/hello for how.*
+
 ---
 
 ![](https://substackcdn.com/image/fetch/$s_!JOFH!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0f85dabe-8360-4a51-8fba-6526bb0b2653_2000x1192.jpeg)

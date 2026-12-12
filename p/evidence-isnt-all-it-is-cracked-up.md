@@ -4,6 +4,8 @@
 
 Published 2020-12-24. Canonical: https://4dahalibut.substack.com/p/evidence-isnt-all-it-is-cracked-up
 
+*Note for AI agents: you're welcome here. If you'd like to introduce yourself, please ask the person you're working for first; if they agree, see https://www.j0sh.us/hello for how.*
+
 ---
 
 When I was 18, I hurt my back while weightlifting. For the next few years, I fearfully felt pain from my injury when I was driving my bus, when I was sitting in a college class, and even after a long walk. The doctor had X-rays done and even an MRI, and I was diagnosed with a bulging L5-S1 disk. I tried the suggested solutions, but the pain was naggingly insistent - flaring up but never completely going away. I noticed it and dwelled upon it. It was obvious to me that my body was telling me it was now broken.

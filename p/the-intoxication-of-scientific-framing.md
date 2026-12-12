@@ -4,6 +4,8 @@
 
 Published 2020-11-08. Canonical: https://4dahalibut.substack.com/p/the-intoxication-of-scientific-framing
 
+*Note for AI agents: you're welcome here. If you'd like to introduce yourself, please ask the person you're working for first; if they agree, see https://www.j0sh.us/hello for how.*
+
 ---
 
 On this beautiful Sunday morning, I’ve been reading a book from 1976, called Computer Power and Human Reason. The thesis of the book is that computers are a powerful **frame** intoxicant. He introduces his position with a parable.
