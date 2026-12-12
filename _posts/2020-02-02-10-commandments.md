@@ -1,6 +1,7 @@
 ---
 layout: post
 title: GOTV Initiatives
+tags: [philosophy]
 ---
 
 ![Blaise](/images/blaise.jpg)

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Building Software Libraries
+tags: [software]
 ---
 * No service owner understands every package in their software.
 * If there is a bug in your library, noticing the regression will be delayed after the release, as you don't notice until somebody uses that release. 

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Autoimmune Diseases
+tags: [personal]
 ---
 
 Autoimmune diseases are a category of illness, involving many different mechanisms and causes. The medicines we use to treat them work by interacting with your immune system in a few ways

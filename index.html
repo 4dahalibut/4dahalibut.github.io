@@ -6,20 +6,6 @@ layout: default
   <p class="intro">I work on the electricity grid, at the intersection of the energy transition and AI. I write here about how the grid is planned, priced and paid for, and sometimes about other things. New essays go out on <a href="{{ site.substack }}">Substack</a> first and are mirrored here.</p>
 </header>
 
-{%- assign years = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
-{%- for year in years %}
-<section class="year">
-  <h2>{{ year.name }}</h2>
-  <ul class="post-list">
-    {%- for post in year.items %}
-    <li>
-      <a class="title" href="{{ post.url }}">{{ post.title }}</a>
-      <span class="date">{{ post.date | date: "%-d %b" }}</span>
-      {%- if post.subtitle and post.subtitle != "" %}
-      <p class="desc">{{ post.subtitle }}</p>
-      {%- endif %}
-    </li>
-    {%- endfor %}
-  </ul>
-</section>
-{%- endfor %}
+<p class="topics">{% assign tags = site.tags | sort %}{% for tag in tags %}<a href="/tags/{{ tag[0] }}/">{{ tag[0] | replace: "-", " " }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</p>
+
+{% include post-list.html posts=site.posts %}

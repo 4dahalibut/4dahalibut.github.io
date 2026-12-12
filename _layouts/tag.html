@@ -1,0 +1,9 @@
+---
+layout: default
+---
+<header class="site-header">
+  <h1>{{ page.tag | replace: "-", " " }}</h1>
+  <p class="meta"><a href="/">All posts</a> · <a href="/tags/{{ page.tag }}/feed.xml">RSS for this tag</a></p>
+</header>
+
+{% assign posts = site.tags[page.tag] %}{% include post-list.html posts=posts %}

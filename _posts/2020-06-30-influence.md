@@ -1,6 +1,7 @@
 ---
 layout: post
 title: One of My Favorite Influence Techniques
+tags: [philosophy]
 ---
 
 ![Thermostat](/images/thermostat.jpg)

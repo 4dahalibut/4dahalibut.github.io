@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Things I learned from my Internship
+tags: [software]
 ---
 
 ## About Myself

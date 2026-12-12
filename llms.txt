@@ -6,13 +6,13 @@ sitemap: false
 
 > {{ site.description }} Essays by {{ site.author }}, mirrored from {{ site.substack }}. Each essay is available as HTML and as raw Markdown; the Substack URL is canonical.
 
-## Essays
-{% for post in site.posts %}{% if post.markdown_url %}
-- [{{ post.title }}]({{ post.markdown_url | absolute_url }}): {% if post.subtitle != "" %}{{ post.subtitle }} {% endif %}({{ post.date | date: "%Y-%m-%d" }}; canonical {{ post.canonical_url }}){% endif %}{% endfor %}
+{% assign tags = site.tags | sort %}{% for tag in tags %}## {{ tag[0] }}
+{% for post in tag[1] %}
+- [{{ post.title }}]({{ post.markdown_url | default: post.url | absolute_url }}){% if post.subtitle and post.subtitle != "" %}: {{ post.subtitle }}{% endif %} ({{ post.date | date: "%Y-%m-%d" }}{% if post.canonical_url %}; canonical {{ post.canonical_url }}{% endif %}){% endfor %}
 
-## Older posts
-{% for post in site.posts %}{% unless post.markdown_url %}
-- [{{ post.title }}]({{ post.url | absolute_url }}) ({{ post.date | date: "%Y-%m-%d" }}){% endunless %}{% endfor %}
+{% endfor %}## Untagged
+{% for post in site.posts %}{% if post.tags.size == 0 %}
+- [{{ post.title }}]({{ post.markdown_url | default: post.url | absolute_url }}) ({{ post.date | date: "%Y-%m-%d" }}){% endif %}{% endfor %}
 
 ## About
 

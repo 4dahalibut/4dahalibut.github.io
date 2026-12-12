@@ -1,0 +1,18 @@
+{%- assign years = include.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
+{%- for year in years %}
+<section class="year">
+  <h2>{{ year.name }}</h2>
+  <ul class="post-list">
+    {%- for post in year.items %}
+    <li>
+      <a class="title" href="{{ post.url }}">{{ post.title }}</a>
+      <span class="date">{{ post.date | date: "%-d %b" }}</span>
+      {%- capture desc %}{% if post.subtitle and post.subtitle != "" %}{{ post.subtitle }} {% endif %}{% include tags.html tags=post.tags %}{% endcapture %}
+      {%- if desc != "" %}
+      <p class="desc">{{ desc }}</p>
+      {%- endif %}
+    </li>
+    {%- endfor %}
+  </ul>
+</section>
+{%- endfor %}

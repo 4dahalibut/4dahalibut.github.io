@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Artificial Photosynthesis
+tags: [energy, climate]
 ---
 
 Over the past two years of reading about the field of artificial photosynthesis, I have become convinced that the field is now at the point where an influx of funding could give rise to a fast tech transfer. 

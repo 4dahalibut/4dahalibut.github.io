@@ -12,6 +12,9 @@ layout: default
       {%- if page.canonical_url %} · <a href="{{ page.canonical_url }}">Originally on Substack</a>{% endif %}
       {%- if page.markdown_url %} · <a href="{{ page.markdown_url }}">Markdown</a>{% endif %}
     </p>
+    {%- if page.tags.size > 0 %}
+    <p class="meta">{% include tags.html tags=page.tags %}</p>
+    {%- endif %}
   </header>
   <div class="entry">
     {{ content }}

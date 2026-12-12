@@ -4,7 +4,10 @@ For each public post this writes
   _posts/substack/<date>-<slug>.html  a Jekyll post served at /p/<slug>/
   p/<slug>.md                         raw Markdown served as-is
 
-Both directories are owned by this script and rebuilt from scratch on every
+It also writes tags/<tag>/ (a page and RSS feed) for every tag used by any
+post: Substack tags for mirrored posts, `tags:` front matter for the rest.
+
+These directories are owned by this script and rebuilt from scratch on every
 run, so edits and deletions on Substack carry over. Nothing is touched unless
 every request succeeds.
 """
@@ -25,6 +28,7 @@ PUBLICATION = "https://4dahalibut.substack.com"
 ROOT = Path(__file__).resolve().parent.parent
 POSTS_DIR = ROOT / "_posts" / "substack"
 MARKDOWN_DIR = ROOT / "p"
+TAGS_DIR = ROOT / "tags"
 USER_AGENT = "j0sh.us-substack-sync (+https://www.j0sh.us)"
 
 
@@ -147,6 +151,31 @@ def yaml_str(s):
     return json.dumps(s or "", ensure_ascii=False)
 
 
+def tag_slug(name):
+    return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+
+
+def post_tags(post):
+    return [tag_slug(t.get("slug") or t["name"]) for t in post.get("postTags") or []]
+
+
+def write_tag_pages():
+    """One page and feed per tag; GitHub Pages can't generate these itself."""
+    tags = set()
+    for f in (ROOT / "_posts").rglob("*"):
+        m = f.is_file() and re.search(r"^tags: \[(.*)\]$", f.read_text(), re.M)
+        if m:
+            tags.update(t.strip() for t in m[1].split(",") if t.strip())
+    shutil.rmtree(TAGS_DIR, ignore_errors=True)
+    for tag in sorted(tags):
+        d = TAGS_DIR / tag
+        d.mkdir(parents=True)
+        (d / "index.html").write_text(f"---\nlayout: tag\ntag: {tag}\n---\n")
+        (d / "feed.xml").write_text(f"---\nlayout: null\ntag: {tag}\nsitemap: false\n---\n"
+                                    "{% assign posts = site.tags[page.tag] %}{% include rss.xml posts=posts %}\n")
+    return tags
+
+
 def render(post, out_posts, out_md):
     slug = post["slug"]
     url = post["canonical_url"]
@@ -168,6 +197,7 @@ def render(post, out_posts, out_md):
         f"canonical_url: {yaml_str(url)}",
         f"markdown_url: /p/{slug}.md",
         f"excerpt: {yaml_str(description)}",
+        f"tags: [{', '.join(post_tags(post))}]",
         "---",
         "",
     ])
@@ -176,7 +206,10 @@ def render(post, out_posts, out_md):
     header = [f"# {post['title']}", ""]
     if post.get("subtitle"):
         header += [f"*{post['subtitle']}*", ""]
-    header += [f"Published {date[:10]}. Canonical: {url}", "", "---", "", ""]
+    header += [f"Published {date[:10]}. Canonical: {url}", ""]
+    if post_tags(post):
+        header += ["Tags: " + ", ".join(post_tags(post)), ""]
+    header += ["---", "", ""]
     (out_md / f"{slug}.md").write_text("\n".join(header) + to_markdown(html) + "\n")
 
 
@@ -200,7 +233,8 @@ def main():
     for src, dest in ((out_posts, POSTS_DIR), (out_md, MARKDOWN_DIR)):
         shutil.rmtree(dest, ignore_errors=True)
         shutil.copytree(src, dest)
-    print(f"Synced {count} posts from {PUBLICATION}")
+    tags = write_tag_pages()
+    print(f"Synced {count} posts from {PUBLICATION}; tags: {', '.join(sorted(tags)) or 'none'}")
 
 
 if __name__ == "__main__":

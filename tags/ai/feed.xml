@@ -1,0 +1,6 @@
+---
+layout: null
+tag: ai
+sitemap: false
+---
+{% assign posts = site.tags[page.tag] %}{% include rss.xml posts=posts %}

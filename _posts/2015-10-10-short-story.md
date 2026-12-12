@@ -1,6 +1,7 @@
 ---
 layout: post
 title: The House
+tags: [personal]
 ---
 
 ![Cabin](/images/cabin.jpeg)
