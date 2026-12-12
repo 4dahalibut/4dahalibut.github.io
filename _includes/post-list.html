@@ -7,7 +7,7 @@
     <li>
       <a class="title" href="{{ post.url }}">{{ post.title }}</a>
       <span class="date">{{ post.date | date: "%-d %b" }}</span>
-      {%- capture desc %}{% if post.subtitle and post.subtitle != "" %}{{ post.subtitle }} {% endif %}{% include tags.html tags=post.tags %}{% endcapture %}
+      {%- capture desc %}{% if post.subtitle and post.subtitle != "" %}{{ post.subtitle }} {% endif %}{% if include.show_tags %}{% include tags.html tags=post.tags %}{% endif %}{% endcapture %}
       {%- if desc != "" %}
       <p class="desc">{{ desc }}</p>
       {%- endif %}

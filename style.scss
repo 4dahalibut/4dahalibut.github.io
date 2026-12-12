@@ -183,3 +183,7 @@ th, td { padding: 0.3em 0.8em; border-bottom: 1px solid var(--separator); text-a
 .social a, .social a:visited { color: var(--secondary); border-bottom: none; }
 .social a:hover { color: var(--text); }
 .social svg { width: 1.15rem; height: 1.15rem; display: block; }
+
+// Home heading: the JDP mark beside "Welcome In".
+.welcome { display: flex; align-items: center; justify-content: center; gap: 0.35em; }
+.welcome .mark { height: 1.15em; width: auto; flex: none; }

@@ -6,4 +6,4 @@ layout: default
   <p class="meta"><a href="/">All posts</a> · <a href="/tags/{{ page.tag }}/feed.xml">RSS for this tag</a></p>
 </header>
 
-{% assign posts = site.tags[page.tag] %}{% include post-list.html posts=posts %}
+{% assign posts = site.tags[page.tag] %}{% include post-list.html posts=posts show_tags=true %}
