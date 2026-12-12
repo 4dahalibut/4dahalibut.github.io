@@ -1,18 +1,13 @@
-Hey josh
+# j0sh.us
 
+Jekyll site served by GitHub Pages at https://www.j0sh.us.
 
-For next version of blag
+Public posts from https://4dahalibut.substack.com are mirrored hourly by
+`.github/workflows/sync-substack.yml`, which runs `_scripts/sync_substack.py`.
+The script owns `_posts/substack/` (HTML posts at `/p/<slug>/`, canonical to
+Substack) and `p/` (raw Markdown at `/p/<slug>.md`); don't edit those by hand.
 
+Run the sync locally:
 
-could use showdown in browser to render markdown http://demo.showdownjs.com/
-or elm-markdown https://package.elm-lang.org/packages/dillonkearns/elm-markdown/latest/
-
-
-kramdown is used internally for jekyll https://kramdown.gettalong.org/documentation.html
-dioxus is a SPA framework in rust https://github.com/DioxusLabs/dioxus
-
-https://kit.svelte.dev/
-
-inspiration: 
-Aesthetics of : https://suspendedreason.github.io/
-Combined with the tech and rendering of : https://fantinel.dev/
+    pip install -r _scripts/requirements.txt
+    python _scripts/sync_substack.py

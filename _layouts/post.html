@@ -1,17 +1,19 @@
 ---
 layout: default
 ---
-
-<article class="post">
-  <h1><u>{{ page.title }}</u></h1>
-
+<article>
+  <header class="post-header">
+    <h1>{{ page.title }}</h1>
+    {%- if page.subtitle and page.subtitle != "" %}
+    <p class="subtitle">{{ page.subtitle }}</p>
+    {%- endif %}
+    <p class="meta">
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time>
+      {%- if page.canonical_url %} · <a href="{{ page.canonical_url }}">Originally on Substack</a>{% endif %}
+      {%- if page.markdown_url %} · <a href="{{ page.markdown_url }}">Markdown</a>{% endif %}
+    </p>
+  </header>
   <div class="entry">
     {{ content }}
   </div>
-
-  <div class="date">
-    Written on {{ page.date | date: "%B %e, %Y" }}
-  </div>
-
-  {% include disqus.html %}
 </article>

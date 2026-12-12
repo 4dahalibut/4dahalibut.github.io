@@ -1,0 +1,21 @@
+---
+layout: null
+sitemap: false
+---
+# {{ site.title }}
+
+> {{ site.description }} Essays by {{ site.author }}, mirrored from {{ site.substack }}. Each essay is available as HTML and as raw Markdown; the Substack URL is canonical.
+
+## Essays
+{% for post in site.posts %}{% if post.markdown_url %}
+- [{{ post.title }}]({{ post.markdown_url | absolute_url }}): {% if post.subtitle != "" %}{{ post.subtitle }} {% endif %}({{ post.date | date: "%Y-%m-%d" }}; canonical {{ post.canonical_url }}){% endif %}{% endfor %}
+
+## Older posts
+{% for post in site.posts %}{% unless post.markdown_url %}
+- [{{ post.title }}]({{ post.url | absolute_url }}) ({{ post.date | date: "%Y-%m-%d" }}){% endunless %}{% endfor %}
+
+## About
+
+- [About]({{ '/about/' | absolute_url }})
+- [RSS feed]({{ '/feed.xml' | absolute_url }})
+- [Sitemap]({{ '/sitemap.xml' | absolute_url }})
