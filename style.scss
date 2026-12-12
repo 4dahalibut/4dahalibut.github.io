@@ -199,7 +199,17 @@ th, td { padding: 0.3em 0.8em; border-bottom: 1px solid var(--separator); text-a
 .desc .tags { margin-left: 0.4em; }
 
 // Icon links on the About page.
-.social { display: flex; gap: 1.1rem; margin-top: 1.5em; }
+.social { display: flex; justify-content: center; gap: 1.1rem; margin-top: 2.4em; }
+.social a { position: relative; }
+.social a::after {
+  content: attr(data-tip);
+  position: absolute; left: 50%; bottom: calc(100% + 8px); transform: translate(-50%, 4px);
+  padding: 2px 8px; border-radius: 3px; white-space: nowrap;
+  font-size: 0.7rem; letter-spacing: 0.04em;
+  background: var(--text); color: var(--bg);
+  opacity: 0; pointer-events: none; transition: opacity 0.12s, transform 0.12s;
+}
+.social a:hover::after, .social a:focus-visible::after { opacity: 1; transform: translate(-50%, 0); }
 .social a, .social a:visited { color: var(--secondary); border-bottom: none; }
 .social a:hover { color: var(--text); }
 .social svg { width: 1.15rem; height: 1.15rem; display: block; }
