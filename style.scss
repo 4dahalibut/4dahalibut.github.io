@@ -1,8 +1,8 @@
 ---
 ---
-// Type and measure after gwern.net (Source Serif 4, small-caps titles,
-// justified text); colours, links and blockquotes after benkuhn.net; the
-// home page essay list after joecarlsmith.com.
+// Type and measure after gwern.net (Source Serif 4, justified text); colours,
+// links and blockquotes after benkuhn.net; the home page essay list after
+// joecarlsmith.com. No all-caps or small-caps anywhere.
 
 // Source Serif 4 (SIL OFL, fonts/OFL.txt), self-hosted and preloaded so text
 // renders in it from the first paint. The fallback face resizes Georgia to the
@@ -84,9 +84,7 @@ a:hover { border-bottom-style: solid; }
 
 nav.top {
   text-align: center;
-  font-size: 0.75rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: 0.85rem;
   color: var(--secondary);
 }
 nav.top { padding: 1.2rem 0 0; }
@@ -100,8 +98,6 @@ h1, h2, h3, h4 { line-height: 1.25; font-weight: 700; }
 .post-header, .site-header { text-align: center; margin: 2.5rem 0 2rem; }
 .post-header h1, .site-header h1 {
   font-size: 2.2rem;
-  font-variant: small-caps;
-  letter-spacing: 0.02em;
   margin: 0 0 0.4rem;
 }
 .subtitle { font-style: italic; margin: 0 0 0.6rem; font-size: 1.1rem; }
@@ -122,9 +118,7 @@ h1, h2, h3, h4 { line-height: 1.25; font-weight: 700; }
   border-bottom: 1px solid var(--separator);
 }
 .entry h3 {
-  font-size: 0.9rem;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  font-size: 1.1rem;
   margin: 1.8em 0 0.6em;
 }
 .entry h4 { font-size: 1rem; font-style: italic; margin: 1.5em 0 0.5em; }
@@ -168,7 +162,6 @@ th, td { padding: 0.3em 0.8em; border-bottom: 1px solid var(--separator); text-a
 // Home page: essays grouped by year, title and date with the subtitle beneath.
 .year h2 {
   font-size: 0.8rem;
-  letter-spacing: 0.08em;
   color: var(--secondary);
   margin: 2.2rem 0 0.6rem;
   border-bottom: 1px solid var(--separator);
@@ -193,9 +186,9 @@ th, td { padding: 0.3em 0.8em; border-bottom: 1px solid var(--separator); text-a
 }
 
 // Tags: a topic line under the home intro, and labels on posts.
-.topics { text-align: center; font-size: 0.8rem; letter-spacing: 0.06em; text-transform: uppercase; }
+.topics { text-align: center; font-size: 0.8rem; }
 .topics a, .tags a { border-bottom: none; }
-.tags { font-size: 0.75rem; letter-spacing: 0.06em; text-transform: uppercase; white-space: nowrap; }
+.tags { font-size: 0.75rem; white-space: nowrap; }
 .desc .tags { margin-left: 0.4em; }
 
 // Icon links on the About page.
@@ -240,9 +233,14 @@ th, td { padding: 0.3em 0.8em; border-bottom: 1px solid var(--separator); text-a
 .gb-message { margin: 0 0 0.3rem; }
 .gb-meta { margin: 0; font-size: 0.8rem; color: var(--secondary); }
 .gb-empty { color: var(--secondary); font-style: italic; }
-.gb-tag { font-size: 0.7rem; letter-spacing: 0.06em; text-transform: uppercase; border: 1px solid var(--separator); border-radius: 3px; padding: 0 0.35em; margin-right: 0.3em; }
+.gb-tag { font-size: 0.75rem; border: 1px solid var(--separator); border-radius: 3px; padding: 0 0.35em; margin-right: 0.3em; }
 
 // Projects page: one block per project, details in a quiet line beneath.
 .projects h2 { font-size: 1.2rem; margin: 2.2em 0 0.4em; border-bottom: none; padding-bottom: 0; }
 .projects h2:first-child { margin-top: 0.5em; }
 .project-meta { font-size: 0.8rem; color: var(--secondary); text-align: left; hyphens: manual; -webkit-hyphens: manual; }
+
+// Keep the six nav links on one line on phones.
+@media (max-width: 430px) {
+  nav.top { font-size: 0.72rem; }
+}
