@@ -198,6 +198,7 @@ def render(post, out_posts, out_md):
         f"markdown_url: /p/{slug}.md",
         f"excerpt: {yaml_str(description)}",
         f"tags: [{', '.join(post_tags(post))}]",
+        *([f"image: {yaml_str(post['cover_image'])}"] if post.get("cover_image") else []),
         "---",
         "",
     ])
