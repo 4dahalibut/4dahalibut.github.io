@@ -12,7 +12,7 @@ I build software and ponder policy at the intersection of the power grid and AI.
   <a href="mailto:{{ site.email }}" aria-label="Email" data-tip="Email">{% include icons/envelope.svg %}</a>
   <a href="https://github.com/{{ site.github }}" aria-label="GitHub" data-tip="GitHub">{% include icons/github.svg %}</a>
   <a href="https://www.linkedin.com/in/4dahalibut" aria-label="LinkedIn" data-tip="LinkedIn">{% include icons/linkedin.svg %}</a>
-  <a href="https://x.com/4dahalibut" aria-label="Twitter" data-tip="Twitter">{% include icons/x-twitter.svg %}</a>
+  <a href="https://x.com/j0shpreuss" aria-label="Twitter" data-tip="Twitter">{% include icons/x-twitter.svg %}</a>
   <a href="https://www.instagram.com/jopreu/" aria-label="Instagram" data-tip="Instagram">{% include icons/instagram.svg %}</a>
   <a href="/images/resume.pdf" aria-label="Resume" data-tip="Resume">{% include icons/file-lines.svg %}</a>
 </p>
