@@ -1,4 +1,4 @@
-# Why data centers made my girlfriends utility bill go up
+# Why data centers made my utility bill go up
 
 *And how BAAJA maybe could help fix it*
 
@@ -34,7 +34,7 @@ So how come BAAJA, the law that was supposed to stop data centers from affecting
 
 Okay so we know data centers are causing your bill to go up, and we KNOW they have all the money in the world. How do we get them to pay?
 
-Well here’s the thing. PJM asked FERC, their federal daddy that they have to ask to do anything, to help with a PART of this. Not the whole thing, but at least make the market price increases go down by a big chunk. PJM asked FERC if they could make the data centers bring new power plants along with them before they connected to the grid, like when we go to a dance event, if there were too many follows and so each new follow had to buddy pass with a lead. However FERC said no to how PJM wrote it up. Mostly, PJM was reaching into stuff that’s the states’ job, and picking on data centers without a good enough reason. FERC even hinted at a fix for next time: make sure the new power plants can actually get their power to the data centers they come with. Which is fair!
+Well here’s the thing. PJM asked FERC, their federal overseer that they have to ask to do anything, to help with a PART of this. Not the whole thing, but at least make the market price increases go down by a big chunk. PJM asked FERC if they could make the data centers bring new power plants along with them before they connected to the grid, like when we go to a dance event, if there were too many follows and so each new follow had to buddy pass with a lead. However FERC said no to how PJM wrote it up. Mostly, PJM was reaching into stuff that’s the states’ job, and picking on data centers without a good enough reason. FERC even hinted at a fix for next time: make sure the new power plants can actually get their power to the data centers they come with. Which is fair!
 
 PJM hasn’t seemed like it wants to fix this and re-ask for permission. However one of the biggest things that BAAJA did that will help here is they made it official that the states themselves can require paired power plants and data centers. BAAJA also said that data centers could officially be discriminated against and made to pay more money, so states can set utility rates where data centers cover the cost increases they cause, and the rest of us don’t get stuck with them.
 
