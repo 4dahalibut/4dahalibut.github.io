@@ -164,25 +164,27 @@ th, td { padding: 0.3em 0.8em; border-bottom: 1px solid var(--separator); text-a
   font-size: 0.8rem;
   color: var(--secondary);
   margin: 2.2rem 0 0.6rem;
-  border-bottom: 1px solid var(--separator);
-  padding-bottom: 0.2rem;
-  position: relative;
+  // The year sits in the middle of its own rule, which breaks to make room for it.
+  display: flex;
+  align-items: center;
+  gap: 0.9em;
+  letter-spacing: 0.04em;
 }
-// Each end of the year rule finishes in a small ornament: a barbed spearhead
-// tapering into the rule, then a dot and a diamond beyond its tip.
+// Each half of the rule is drawn as a mask so it takes the separator colour: a 1px line,
+// and at its outer end a small ornament (a barbed spearhead tapering into the line with
+// two beads on its shaft, then a dot, a hollow diamond and a last dot beyond the tip).
 .year h2::before, .year h2::after {
   content: "";
-  position: absolute;
-  bottom: -4px;
-  width: 140px;
-  height: 8px;
+  flex: 1;
+  height: 10px;
   background: var(--separator);
-  $finial: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 140 8'%3E%3Cpath d='M0 4L3 1.8L6 4L3 6.2Z'/%3E%3Ccircle cx='10.5' cy='4' r='.9'/%3E%3Cpath d='M15 4Q22 1.4 28 .9Q26 3 32 3.5L140 3.75V4.25L32 4.5Q26 5 28 7.1Q22 6.6 15 4Z'/%3E%3C/svg%3E");
-  -webkit-mask: $finial no-repeat center / 100% 100%;
-  mask: $finial no-repeat center / 100% 100%;
+  $finial: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 10'%3E%3Ccircle cx='.8' cy='5' r='.6'/%3E%3Cpath fill-rule='evenodd' d='M2.6 5L5.6 2.7L8.6 5L5.6 7.3ZM4.3 5L5.6 4L6.9 5L5.6 6Z'/%3E%3Ccircle cx='11.6' cy='5' r='.8'/%3E%3Cpath d='M15 5Q22 2.3 28 1.7Q26 4 32 4.5L160 4.75V5.25L32 5.5Q26 6 28 8.3Q22 7.7 15 5Z'/%3E%3Cpath d='M40 5Q44.5 3.2 49 5Q44.5 6.8 40 5Z'/%3E%3Cpath d='M53 5Q55.5 4 58 5Q55.5 6 53 5Z'/%3E%3C/svg%3E");
+  $line: linear-gradient(#000, #000);
+  -webkit-mask: $finial no-repeat left center / 160px 10px, $line no-repeat right center / calc(100% - 15px) 1px;
+  mask: $finial no-repeat left center / 160px 10px, $line no-repeat right center / calc(100% - 15px) 1px;
 }
-.year h2::before { left: -15px; }
-.year h2::after { right: -15px; transform: scaleX(-1); }
+.year h2::before { margin-left: -15px; }
+.year h2::after { margin-right: -15px; transform: scaleX(-1); }
 .post-list { list-style: none; margin: 0; padding: 0; }
 .post-list li {
   display: grid;
