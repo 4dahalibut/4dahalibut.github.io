@@ -166,7 +166,23 @@ th, td { padding: 0.3em 0.8em; border-bottom: 1px solid var(--separator); text-a
   margin: 2.2rem 0 0.6rem;
   border-bottom: 1px solid var(--separator);
   padding-bottom: 0.2rem;
+  position: relative;
 }
+// Each end of the year rule finishes in a small ornament: a barbed spearhead
+// tapering into the rule, then a dot and a diamond beyond its tip.
+.year h2::before, .year h2::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  width: 140px;
+  height: 8px;
+  background: var(--separator);
+  $finial: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 140 8'%3E%3Cpath d='M0 4L3 1.8L6 4L3 6.2Z'/%3E%3Ccircle cx='10.5' cy='4' r='.9'/%3E%3Cpath d='M15 4Q22 1.4 28 .9Q26 3 32 3.5L140 3.75V4.25L32 4.5Q26 5 28 7.1Q22 6.6 15 4Z'/%3E%3C/svg%3E");
+  -webkit-mask: $finial no-repeat center / 100% 100%;
+  mask: $finial no-repeat center / 100% 100%;
+}
+.year h2::before { left: -15px; }
+.year h2::after { right: -15px; transform: scaleX(-1); }
 .post-list { list-style: none; margin: 0; padding: 0; }
 .post-list li {
   display: grid;
