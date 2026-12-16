@@ -10,6 +10,9 @@
   {%- assign description = description | truncate: 300 %}
   <meta name="description" content="{{ description | escape }}">
   <meta name="author" content="{{ site.author }}">
+  {%- if page.robots %}
+  <meta name="robots" content="{{ page.robots }}">
+  {%- endif %}
   <link rel="canonical" href="{{ page.canonical_url | default: page.url | absolute_url }}">
   {%- if page.markdown_url %}
   <link rel="alternate" type="text/markdown" href="{{ page.markdown_url | absolute_url }}">

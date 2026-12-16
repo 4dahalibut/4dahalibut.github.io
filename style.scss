@@ -244,3 +244,8 @@ th, td { padding: 0.3em 0.8em; border-bottom: 1px solid var(--separator); text-a
 @media (max-width: 430px) {
   nav.top { font-size: 0.72rem; }
 }
+
+// Ideas page.
+.ideas h2 { font-size: 1.1rem; margin: 2em 0 0.4em; border-bottom: none; padding-bottom: 0; }
+.ideas ul { padding-left: 1.2em; }
+.ideas li { margin: 0.5em 0; }
