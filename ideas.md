@@ -23,5 +23,7 @@ Essays I haven't written yet. If one of these interests you, [tell me](/guestboo
 - **Organizations don't act in their own interest.** The innovator's dilemma, generalized, and why smarter models won't automatically earn more: the people using them want to do their current job faster, not reinvent it.
 - **What does "impossible to hack" mean for grid control systems?** Market clearing and SCADA have to run continuously. What security standard is the right one for software that can never go down?
 - **What governments never sacrifice.** Diffuse, hard-to-trace losses, like fewer entry-level hires, are exactly what gets given up, which undercuts the claim that AI won't take jobs.
+- **Why does an interconnection agreement take so long?** Told through PJM's interim interconnection service.
+- **What's in the NERC large load comments.** A read through the comments filed with NERC on large loads.
 
 </div>
