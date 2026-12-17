@@ -25,5 +25,6 @@ Essays I haven't written yet. If one of these interests you, [tell me](/guestboo
 - **What governments never sacrifice.** Diffuse, hard-to-trace losses, like fewer entry-level hires, are exactly what gets given up, which undercuts the claim that AI won't take jobs.
 - **Why does an interconnection agreement take so long?** Told through PJM's interim interconnection service.
 - **What's in the NERC large load comments.** A read through the comments filed with NERC on large loads.
+- **How big are DERs, really?** Quantifying distributed energy resources against conventional generation.
 
 </div>
