@@ -25,6 +25,14 @@ Essays I haven't written yet. If one of these interests you, [tell me](/guestboo
 - **What governments never sacrifice.** Diffuse, hard-to-trace losses, like fewer entry-level hires, are exactly what gets given up, which undercuts the claim that AI won't take jobs.
 - **Why does an interconnection agreement take so long?** Told through PJM's interim interconnection service.
 - **What's in the NERC large load comments.** A read through the comments filed with NERC on large loads.
-- **How big are DERs, really?** Quantifying distributed energy resources against conventional generation.
+- **How big are DERs, really?** Quantifying distributed energy resources against conventional generation. The sharpest case is that demand response doesn't show up when it's needed. It still counts as capacity on paper: PJM carries about 7 GW and just raised its accreditation. But in real emergencies it keeps delivering about a third of what it promised. The pattern holds across RTOs and years, and the reason is the design: aggregators get paid for being available, not for performing, and thousands of separate customers can't be made to follow through under stress. Assets one operator directly controls (batteries, a single big flexible load like a bitcoin miner) do follow through. This matters now because the "flexible data center" pitch is the same DR promise again, at gigawatt scale.
+
+  Five details to keep:
+
+  1. Elliott cold open: curtailment providers told PJM they could cut 4,336 MW on Dec. 23 and 7,400 MW the next day, but delivered only 1,100 MW and 2,400 MW, roughly 25–32%. ([Utility Dive](https://www.utilitydive.com/news/pjm-winter-storm-elliott-report-gas-generation/688217/))
+  2. The same third in California: CAISO found third-party DR supplied only 36% of committed reductions in summer 2022, and on August 14, 2020, third-party providers delivered 41% of scheduled reductions. ([Cal Advocates](https://www.publicadvocates.cpuc.ca.gov/-/media/cal-advocates-website/files/press-room/reports-and-analyses/230710-caladvocates-without-critical-reforms-demand-response-not-ready-to-scale.pdf))
+  3. How it's gamed: aggregators bid near the price cap to collect capacity payments without being dispatched, and size bids just under the penalty threshold, so falling short costs them almost nothing. ([Cal Advocates](https://www.publicadvocates.cpuc.ca.gov/-/media/cal-advocates-website/files/press-room/reports-and-analyses/230710-caladvocates-without-critical-reforms-demand-response-not-ready-to-scale.pdf))
+  4. Accreditation went up anyway: PJM's DR rating rose from 69% to 92% mostly because the DR performance window was removed. That was a modeling change, not new evidence that DR performs.
+  5. The steelman to handle: Riot curtailed more than 95% of its power in the August 2023 Texas heat wave. It worked because one operator controlled a load that was cheap to give up, which is the line between flexibility that works and flexibility that doesn't.
 
 </div>
