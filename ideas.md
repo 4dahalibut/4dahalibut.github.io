@@ -34,5 +34,6 @@ Essays I haven't written yet. If one of these interests you, [tell me](/guestboo
   3. How it's gamed: aggregators bid near the price cap to collect capacity payments without being dispatched, and size bids just under the penalty threshold, so falling short costs them almost nothing. ([Cal Advocates](https://www.publicadvocates.cpuc.ca.gov/-/media/cal-advocates-website/files/press-room/reports-and-analyses/230710-caladvocates-without-critical-reforms-demand-response-not-ready-to-scale.pdf))
   4. Accreditation went up anyway: PJM's DR rating rose from 69% to 92% mostly because the DR performance window was removed. That was a modeling change, not new evidence that DR performs.
   5. The steelman to handle: Riot curtailed more than 95% of its power in the August 2023 Texas heat wave. It worked because one operator controlled a load that was cheap to give up, which is the line between flexibility that works and flexibility that doesn't.
+- **If we cured our biases, would we be less human?** Kahneman-style biases, and what would be left of us without them.
 
 </div>
