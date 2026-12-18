@@ -36,6 +36,6 @@ What caused the grid to desynchronize is called pole splitting. As the two sides
 
 This is what mucked up the grid. The phase gap shot from 18 degrees and spun around to 165 in a second, and once that happened everything fell apart voltage wise. The generators didn’t have any pull on the loads when there’s no synchronous force any more.
 
-I’m not sure how they need to fix the grid, but I’d think they just need to beef up the connections so those poles stop slipping. Nina, our original thesis author, was mostly looking for the Northwest WestFjord area to be able to self govern, but to me Iceland needs it’s ring to be robust more than anything else.
+To fix Icelands grid, what they’re going to do is install higher kV lines across the north of the country. This will allow the two sides to have enough of an effect on eachother to not have such sudden desynchronization issues. The way I think of this as a dancer is through the idea of frame - we need to have a stiff enough connection with our partners that when we move that force can move us as a pair instead of tearing us away to move solo.
 
 Thesis: https://skemman.is/bitstream/1946/51301/3/MSC\_NinaLea\_2025.pdf
